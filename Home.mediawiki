@@ -1,0 +1,25 @@
+PSA: We're currently migrating from MediaWiki, please find more information on our previous [http://newtondynamics.com/wiki/index.php5?title=Main_Page WIKI]
+
+=== Welcome to the [http://newtondynamics.com Newton Game Dynamics] WIKI. ===
+
+If you are here just for the function manual, go to the [[API Database]]. 
+
+=== Main Contents ===
+* [[Tutorials]] - Getting started with the Newton SDK.
+* [[FAQ]] - main FAQ page, with answers to common Newton SDK questions.
+* [[:Category:Porting old code from newton 1.53|Porting old code to use Newton 2.0]] - Various Pages describing important api changes in newton 2.0. 
+* [[Integration]] - tips and tricks for integrating Newton with other engines
+* [[API Database]] - descriptions / comments / notes / bugs for specific functions in the API.
+** [[Newton SDK 2.0 API reference]] - Categorized list of all functions in Newton version 2.0 
+** [[List of all newton functions in 2.0]] - Complete list of all functions in Newton version 2.0
+** [[List of all newton functions in 1.35]] - Complete list of all functions in Newton version 1.35
+** [[API_Database#Callbacks|Callbacks]] - Callbacks
+** [[Callbacks Diagram]] - Order in which newton calls your callbacks 
+** [[API_Database#Structures|Structures]] - Structures
+
+=== Newton features ===
+
+* [[Joints]] - Overview and examples for all the joint types that are offered
+* [[Collision primitives]] - Overview of available collision shapes.
+* [[Materials]] - Overview of Newton Materials.
+* [[Buoyancy]] - Overview of how buoyancy works in Newton, and tips for building buoyant bodies.
