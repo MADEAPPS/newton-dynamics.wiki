@@ -9,6 +9,7 @@ If you are here just for the function manual, go to the [[API Database]].
 * [[FAQ]] - main FAQ page, with answers to common Newton SDK questions.
 * [[:Category:Porting old code from newton 1.53|Porting old code to use Newton 2.0]] - Various Pages describing important api changes in newton 2.0. 
 * [[Integration]] - tips and tricks for integrating Newton with other engines
+* [[Build]] - how to build
 * [[API Database]] - descriptions / comments / notes / bugs for specific functions in the API.
 ** [[Newton SDK 2.0 API reference]] - Categorized list of all functions in Newton version 2.0 
 ** [[List of all newton functions in 2.0]] - Complete list of all functions in Newton version 2.0
