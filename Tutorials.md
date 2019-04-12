@@ -36,5 +36,5 @@ Use this tutorial for only proving execution on iOS and studying how-to guide. [
 ### Engine integrations
 
 1. [[Irrlicht + Newton 2 + Lua|http://shybovycha.github.io/irrlicht-newton-tutorials/]]
-2. [[Irrlicht + Newton 2|http://newtondynamics.com/wiki/index.php5?title=Tutorial_-_Irrlicht_Engine_with_Newton_(triangle_meshes_tutorial)]]
+2. [Irrlicht + Newton 2](http://newtondynamics.com/wiki/index.php5?title=Tutorial_-_Irrlicht_Engine_with_Newton_(triangle_meshes_tutorial))
 3. [[OgreNewt|http://newtondynamics.com/wiki/index.php5?title=Tutorial_-_Ogre_and_Newton_with_OgreNewt_beginners_guide]]
