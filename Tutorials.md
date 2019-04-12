@@ -1,3 +1,5 @@
+> Hint: Actual tutorials at [newtondynamics.com](http://newtondynamics.com/wiki/index.php5?title=Tutorials)
+
 ## Official tutorials
 
 The Tutorials for Newton 2.0 are built on a common tutorial framework written in C++ provided with the SDK. The framework utilises OpenGL (which is not required to use newton) and all samples are configured for compilation with Microsoft Visual Studio 6 and Microsoft Visual Studio .NET. A basic understanding of C++, 3D Graphics, and Newtonian Physics are assumed.
